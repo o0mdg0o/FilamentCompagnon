@@ -23,11 +23,11 @@ A free app for Windows (and macOS and Linux, experimental) that adds 230 filamen
 
 ## Download
 
-**Latest version: 2.1.2 (beta)** — adds 6 ZYYX filaments (proPLA, proABS, Flex 60D, proNylon, proCarbon, proGlass)
+**Latest version: 2.1.3 (beta)** — [release notes](../../releases/tag/v2.1.3)
 
-**[⬇ Download FilamentCompagnon v2.1.2 (beta) for Windows](download/FilamentCompagnon_v2.1.2.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
+**[⬇ Download FilamentCompagnon v2.1.3 (beta) for Windows](download/FilamentCompagnon_v2.1.3.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
-All versions are in [Releases](../../releases). The Windows version is also in the [`download/`](download/) folder.
+All versions (Windows, macOS, Linux) are in the [`download/`](download/) folder, with their SHA-256 checksums.
 
 - **Windows 10 / 11, 64-bit.**
 - Requires the **.NET Desktop Runtime 8** (or newer). If it is missing, Windows offers to download it the first time you start the app.
@@ -35,12 +35,12 @@ All versions are in [Releases](../../releases). The Windows version is also in t
 
 ### 🍎 macOS (experimental)
 
-The macOS version has the same features as Windows. Download it from the [latest release](../../releases/tag/v2.1.1):
+The macOS version has the same features as Windows. Download it from the [`download/`](download/) folder:
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_AppleSilicon.zip) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`FilamentCompagnon_v2.1.1_macOS_Intel.zip`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_macOS_Intel.zip) | Mac with Intel processor |
+| [`FilamentCompagnon_v2.1.3_macOS_AppleSilicon.zip`](download/FilamentCompagnon_v2.1.3_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`FilamentCompagnon_v2.1.3_macOS_Intel.zip`](download/FilamentCompagnon_v2.1.3_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `FilamentCompagnon.app` into **Applications**.
@@ -53,11 +53,11 @@ The macOS version has the same features as Windows. Download it from the [latest
 
 ### 🐧 Linux (experimental)
 
-The Linux version has the same features as macOS. Download it from the [latest release](../../releases/tag/v2.1.1):
+The Linux version has the same features as macOS. Download it from the [`download/`](download/) folder:
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.1_Linux_x64.tar.gz`](https://github.com/o0mdg0o/FilamentCompagnon/releases/download/v2.1.1/FilamentCompagnon_v2.1.1_Linux_x64.tar.gz) | Linux 64-bit (x86_64) desktop |
+| [`FilamentCompagnon_v2.1.3_Linux_x64.tar.gz`](download/FilamentCompagnon_v2.1.3_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Works with Bambu Studio, Creality Print and Flash Studio installed as **AppImage, Flatpak or package**. Nothing else to install: .NET is included.
 - Unpack the archive, then:
