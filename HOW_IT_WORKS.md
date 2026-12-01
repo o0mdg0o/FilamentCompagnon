@@ -4,7 +4,7 @@ In one sentence: the app starts from **the slicer's own generic profile** for th
 
 ## 1. The brand pack (built in advance, embedded in the app)
 
-The filament values are not downloaded while you use the app. They come from a "pack" built once and embedded in the executable: 3,147 filaments from 229 brands, taken from five public sources.
+The filament values are not downloaded while you use the app. They come from a "pack" built once and embedded in the executable: 3,153 filaments from 230 brands, taken from five public sources and the ZYYX datasheets.
 
 | Source | Content | Priority |
 |---|---|---|
@@ -13,6 +13,7 @@ The filament values are not downloaded while you use the app. They come from a "
 | Open Filament Database | datasheets: temperatures, bed, density, max flow | 3 |
 | SpoolmanDB | datasheets: temperatures, density | 4 |
 | Bambu Studio | Bambu Lab filaments, for Creality Print and Flash Studio only | — |
+| ZYYX datasheets | ZYYX filaments only: density (and temperatures for proCarbon) | — |
 
 These sources often overlap. Each filament is therefore kept from **a single source**, the one with the highest priority, so that no value ever overwrites another. Duplicates are detected even when the spelling differs ("eSUN 3D" = "eSUN", "HT-PLA Pro Matte" = "PLA HT-PLA PRO Matte").
 

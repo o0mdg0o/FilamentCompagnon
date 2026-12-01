@@ -3,7 +3,7 @@
 [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20project-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/o0mdg0o)
 
 **Real filament brands for Bambu Studio, Creality Print and Flash Studio (Flashforge).**
-A free app for Windows (and macOS and Linux, experimental) that adds 229 filament brands (about 3,100 filaments) to the *System presets* menu of your slicer, one submenu per brand, for the printers you choose. No more "Generic PLA" for every third-party spool.
+A free app for Windows (and macOS and Linux, experimental) that adds 230 filament brands (about 3,150 filaments) to the *System presets* menu of your slicer, one submenu per brand, for the printers you choose. No more "Generic PLA" for every third-party spool.
 
 > ⚠️ **Beta.** It works on the author's machines, but there may be bugs. Feedback, bug reports and brand requests are welcome in [Issues](../../issues).
 
@@ -23,9 +23,9 @@ A free app for Windows (and macOS and Linux, experimental) that adds 229 filamen
 
 ## Download
 
-**Latest version: 2.1.1 (beta)** — [release notes](../../releases/tag/v2.1.1)
+**Latest version: 2.1.2 (beta)** — adds 6 ZYYX filaments (proPLA, proABS, Flex 60D, proNylon, proCarbon, proGlass)
 
-**[⬇ Download FilamentCompagnon v2.1.1 (beta) for Windows](download/FilamentCompagnon_v2.1.1.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
+**[⬇ Download FilamentCompagnon v2.1.2 (beta) for Windows](download/FilamentCompagnon_v2.1.2.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
 All versions are in [Releases](../../releases). The Windows version is also in the [`download/`](download/) folder.
 
@@ -82,7 +82,7 @@ If several are installed, pick the slicer in the list at the top of the window. 
 
 ## Features
 
-- **229 brands, ~3,100 filaments** — eSUN, Polymaker, SUNLU, Prusament, Elegoo, Overture, addnorth, 3DJAKE…
+- **230 brands, ~3,150 filaments** — eSUN, Polymaker, SUNLU, Prusament, Elegoo, Overture, addnorth, 3DJAKE…
 - **Bambu Lab filaments in Creality Print and Flash Studio** — Bambu PLA Basic, PLA Matte, PETG HF, ABS… with values kept within the slicer maker's limits (Bambu Studio already has them).
 - **Native menu** — profiles appear in *System presets*, grouped by brand, next to the slicer's own brands.
 - **No duplicates** — filaments the slicer already provides (Bambu PLA, Creality Hyper PLA…) are skipped.
@@ -107,7 +107,7 @@ The built-in **Help** button explains everything in detail. To understand how pr
 
 In one sentence: the app starts from **the slicer's own generic profile** for the right filament type and the right printer, applies the **brand's values** on top, then checks that everything stays within **the slicer maker's own limits**.
 
-1. **The brand pack** — 3,147 filaments from 229 brands, built in advance from public sources (OrcaSlicer, PrusaSlicer, Open Filament Database, SpoolmanDB, and Bambu Studio for Bambu Lab filaments) and embedded in the app. Each filament comes from **one source only** (the highest-priority one), so no value ever overwrites another. Only the values set by the brand are kept: temperatures, flow, cooling, density…
+1. **The brand pack** — 3,153 filaments from 230 brands, built in advance from public sources (OrcaSlicer, PrusaSlicer, Open Filament Database, SpoolmanDB, ZYYX datasheets, and Bambu Studio for Bambu Lab filaments) and embedded in the app. Each filament comes from **one source only** (the highest-priority one), so no value ever overwrites another. Only the values set by the brand are kept: temperatures, flow, cooling, density…
 2. **Reading your setup** — the app finds your slicers, reads their official profiles (every filament, generic profile and printer of your version) and detects your printers.
 3. **Building each profile** — for each brand and printer, it takes the best variant of the brand's profile (tuned for your model if available), starts from the slicer's **generic profile of the same type** for that printer (e.g. "Generic PETG @BBL H3C"), and applies the brand's values on top. Each profile gets a **stable ID**, which is what makes AMS sync work.
 4. **Safety rules** — values are kept within what Bambu, Creality or Flashforge themselves use for the same filament type on the same printer (nozzle, plates, chamber, max volumetric speed, retraction…). Abrasives require a hardened nozzle; pressure advance is never imposed. Every correction is shown in orange in the preview.
@@ -135,6 +135,7 @@ The filament values come from public sources, in this order of priority (the fir
 | [Open Filament Database](https://github.com/OpenFilamentCollective/open-filament-database) by the Open Filament Collective | MIT | 1,672 |
 | [SpoolmanDB](https://github.com/Donkie/SpoolmanDB) by Donkie | MIT | 212 |
 | [Bambu Studio](https://github.com/bambulab/BambuStudio) profiles by Bambu Lab (Bambu Lab filaments only) | AGPL-3.0 | 51 |
+| [ZYYX Labs datasheets](https://www.zyyxlabs.com/sv/datablad/) (ZYYX filaments only, numeric values) | manufacturer data | 6 |
 
 The complete data pack used by the app is published in [`data/`](data/) under these licenses — see [`data/README.md`](data/README.md).
 
