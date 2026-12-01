@@ -23,7 +23,7 @@ A free app for Windows (and macOS and Linux, experimental) that adds 230 filamen
 
 ## Download
 
-**Latest version: 2.1.3 (beta)** — [release notes](../../releases/tag/v2.1.3)
+**Latest version: 2.1.3 (beta)** — [what changed](download/README.md#changes)
 
 **[⬇ Download FilamentCompagnon v2.1.3 (beta) for Windows](download/FilamentCompagnon_v2.1.3.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
