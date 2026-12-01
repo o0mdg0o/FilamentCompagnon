@@ -23,11 +23,11 @@ A free app for Windows (and macOS and Linux, experimental) that adds 230 filamen
 
 ## Download
 
-**Latest version: 2.1.3 (beta)** — [release notes](../../releases/tag/v2.1.3)
+**Latest version: 2.1.4 (beta)** — [release notes](../../releases/tag/v2.1.4)
 
-**[⬇ Download FilamentCompagnon v2.1.3 (beta) for Windows](download/FilamentCompagnon_v2.1.3.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
+**[⬇ Download FilamentCompagnon v2.1.4 (beta) for Windows](download/FilamentCompagnon_v2.1.4.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
-[![VirusTotal: 1/68](https://img.shields.io/badge/VirusTotal-1%2F68-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/a8a6557d79e906f37e48e25be078c1e6f0c0183a885cd640394704c7cd4d8578) — `FilamentCompagnon.exe` 2.1.3 scanned by 68 antivirus engines on 1 December 2026: only SecureAge flags it; Microsoft Defender, Kaspersky, ESET, Bitdefender and the others find nothing. The app is not code-signed yet, so Windows SmartScreen may still show a warning on first launch.
+[![VirusTotal: 1/70](https://img.shields.io/badge/VirusTotal-1%2F70-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95) — `FilamentCompagnon.exe` 2.1.4 scanned by 70 antivirus engines on 1 December 2026: only SecureAge flags it; Microsoft Defender, Kaspersky, ESET, Bitdefender and the others find nothing. The app is not code-signed yet, so Windows SmartScreen may still show a warning on first launch.
 
 All versions (Windows, macOS, Linux) are in the [`download/`](download/) folder, with their SHA-256 checksums.
 
@@ -41,8 +41,8 @@ The macOS version has the same features as Windows. Download it from the [`downl
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.3_macOS_AppleSilicon.zip`](download/FilamentCompagnon_v2.1.3_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
-| [`FilamentCompagnon_v2.1.3_macOS_Intel.zip`](download/FilamentCompagnon_v2.1.3_macOS_Intel.zip?raw=1) | Mac with Intel processor |
+| [`FilamentCompagnon_v2.1.4_macOS_AppleSilicon.zip`](download/FilamentCompagnon_v2.1.4_macOS_AppleSilicon.zip?raw=1) | Mac with Apple chip (M1, M2, M3, M4…) |
+| [`FilamentCompagnon_v2.1.4_macOS_Intel.zip`](download/FilamentCompagnon_v2.1.4_macOS_Intel.zip?raw=1) | Mac with Intel processor |
 
 - **macOS 12 Monterey or newer.** Nothing else to install: .NET is included.
 - Unzip, drag `FilamentCompagnon.app` into **Applications**.
@@ -59,7 +59,7 @@ The Linux version has the same features as macOS. Download it from the [`downloa
 
 | File | For |
 |---|---|
-| [`FilamentCompagnon_v2.1.3_Linux_x64.tar.gz`](download/FilamentCompagnon_v2.1.3_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
+| [`FilamentCompagnon_v2.1.4_Linux_x64.tar.gz`](download/FilamentCompagnon_v2.1.4_Linux_x64.tar.gz?raw=1) | Linux 64-bit (x86_64) desktop |
 
 - Works with Bambu Studio, Creality Print and Flash Studio installed as **AppImage, Flatpak or package**. Nothing else to install: .NET is included.
 - Unpack the archive, then:
