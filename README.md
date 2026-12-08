@@ -27,7 +27,7 @@ A free app for Windows (and macOS and Linux, experimental) that adds 230 filamen
 
 **[⬇ Download FilamentCompagnon v2.1.4 (beta) for Windows](download/FilamentCompagnon_v2.1.4.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
-[![VirusTotal: 1/70](https://img.shields.io/badge/VirusTotal-1%2F70-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95) — `FilamentCompagnon.exe` 2.1.4 scanned by 70 antivirus engines on 1 December 2026: only SecureAge flags it; Microsoft Defender, Kaspersky, ESET, Bitdefender and the others find nothing. The app is not code-signed yet, so Windows SmartScreen may still show a warning on first launch.
+[![VirusTotal: 1/68](https://img.shields.io/badge/VirusTotal-1%2F68-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95) — `FilamentCompagnon.exe` 2.1.4 scanned by 68 antivirus engines on 8 December 2026: only SecureAge flags it; Microsoft Defender, Kaspersky, ESET, Bitdefender and the others find nothing. The app is not code-signed yet, so Windows SmartScreen may still show a warning on first launch.
 
 All versions (Windows, macOS, Linux) are in the [`download/`](download/) folder, with their SHA-256 checksums.
 
@@ -88,7 +88,8 @@ If several are installed, pick the slicer in the list at the top of the window. 
 - **Bambu Lab filaments in Creality Print and Flash Studio** — Bambu PLA Basic, PLA Matte, PETG HF, ABS… with values kept within the slicer maker's limits (Bambu Studio already has them).
 - **Native menu** — profiles appear in *System presets*, grouped by brand, next to the slicer's own brands.
 - **No duplicates** — filaments the slicer already provides (Bambu PLA, Creality Hyper PLA…) are skipped.
-- **AMS sync friendly** — set an AMS slot to one of these filaments **once, from Bambu Studio's *Device* tab**. After that, every *Synchronize filaments* brings it back instead of "Generic PLA".
+- **Two places in Bambu Studio** — *System presets* (recommended: one submenu per brand, stays on your computer) or *User presets* ("Custom" menu, synced to your Bambu account: tick only a few brands, the app warns you above 150 profiles). Creality Print and Flash Studio: *System presets* only.
+- **AMS slots** — the printer only keeps the filament IDs it knows (Bambu's own filaments and the user presets synced to your account). To set an AMS slot to a brand, install that brand as **User presets**, then set the slot from Bambu Studio's *Device* tab. With *System presets*, the slot falls back to the generic type (e.g. "PLA").
 - **Safety rules** — every profile is kept within what the slicer's maker itself uses for the same filament type on the same printer (nozzle and bed temperatures, chamber, max volumetric speed, retraction…). Abrasive filaments (CF, GF, glow…) require a hardened nozzle. Pressure advance is never imposed.
 - **Clean and reversible** — backup before every change, full uninstall in one click.
 - **Survives slicer updates** — when a slicer update removes the profiles, the app offers to restore them. Shortcut tip: `FilamentCompagnon.exe launch bambu` (or `launch creality`) restores them if needed and starts the slicer.
@@ -105,6 +106,8 @@ The built-in **Help** button explains everything in detail. To understand how pr
 
 **After a slicer update or reinstall**, start FilamentCompagnon again to restore the profiles (see [How it works](#how-it-works), step 6).
 
+**After a FilamentCompagnon update**, the brands already installed were made by the previous version: the **Apply** button shows **"update to v…"**. Click it once to regenerate them with the fixes of the new version (same brands, same printers).
+
 ## How it works
 
 In one sentence: the app starts from **the slicer's own generic profile** for the right filament type and the right printer, applies the **brand's values** on top, then checks that everything stays within **the slicer maker's own limits**.
@@ -115,14 +118,16 @@ In one sentence: the app starts from **the slicer's own generic profile** for th
 4. **Safety rules** — values are kept within what Bambu, Creality or Flashforge themselves use for the same filament type on the same printer (nozzle, plates, chamber, max volumetric speed, retraction…). Abrasives require a hardened nozzle; pressure advance is never imposed. Every correction is shown in orange in the preview.
 5. **Installing** — profiles are written to the slicer's system folder and registered so they appear under **System presets**, one submenu per brand. The app runs the same checks as the slicer's loader, makes a backup and keeps a manifest, so it can remove everything cleanly or restore it.
 6. **After a slicer update or reinstall** — the slicer removes the FilamentCompagnon profiles, but your selection is kept. Start the slicer once, quit it, then **start FilamentCompagnon again** and click **Restore them** (or tick your brands and click **Apply**). The shortcut `FilamentCompagnon.exe launch bambu` (or `launch creality`) does it automatically.
-7. **AMS sync** — set an AMS slot once from Bambu Studio's **Device** tab (not from the printer's screen): every *Synchronize filaments* then brings back the right profile instead of "Generic PLA".
+7. **After a FilamentCompagnon update** — the **Apply** button shows **"update to v…"**: click it once to regenerate the installed brands with the new version.
+8. **AMS slots** — the printer only keeps the filament IDs it knows: Bambu's own filaments and the user presets synced to your Bambu account. For a brand you load in the AMS, install it as **User presets** and set the slot from Bambu Studio's **Device** tab (not from the printer's screen).
 
 Full details: [**How it works**](HOW_IT_WORKS.md).
 
 ## Good to know
 
 - Profiles are **starting points**, not lab-tested values. For technical filaments (PA, PC, CF…), calibrate (flow, pressure advance) and print a small test part first.
-- The profiles live only on your computer: they are not synced to the Bambu cloud.
+- In *System presets* the profiles live only on your computer. In *User presets* (Bambu Studio only) they are synced to your Bambu account, like the filaments you create yourself.
+- Your selection, the report and the backups are in `%LOCALAPPDATA%\FilamentCompagnon\` (macOS: `~/Library/Application Support/FilamentCompagnon/`, Linux: `~/.local/share/FilamentCompagnon/`).
 - FilamentCompagnon is **not affiliated** with Bambu Lab, Creality, Flashforge, OrcaSlicer, Prusa Research or any filament manufacturer.
 - **Made with AI assistance**: parts of the app (code, conversion and safety rules, documentation) were created with the help of an AI (Claude, by Anthropic), under the author's direction. AI-created content may contain errors, so always check the settings before printing.
 

@@ -66,7 +66,8 @@ Every correction is recorded: you see it in orange in the preview and in the rep
 
 ## 5. Installing into the slicer
 
-- The profiles are written to the slicer's system folder, under `filament/FilamentCompagnon/<Brand>/`.
+- **System presets** (default, the only choice for Creality Print and Flash Studio): the profiles are written to the slicer's system folder, under `filament/FilamentCompagnon/<Brand>/`.
+- **User presets** (Bambu Studio only): the profiles are written to your user folder (`user/<your id>/filament/`), like the filaments you create with Bambu Studio's wizard, and Bambu Studio syncs them to your account at its next start.
 - They are declared in the slicer's vendor file (`BBL.json`, `Creality.json` or `Flashforge.json`) and made visible in its configuration file (`.conf`). That is why they appear under **System presets**, with one submenu per brand.
 - Before writing, the app runs the same checks as the slicer's loader: a single invalid file would make the slicer reject **its whole list** of profiles.
 - It also makes a backup and keeps a manifest of what it added. This is how it can **remove everything** cleanly, or **put everything back** after a slicer update.
@@ -84,9 +85,18 @@ To get them back:
 
 Tip: use the shortcut `FilamentCompagnon.exe launch bambu` (or `launch creality`) to start the slicer: it restores the profiles automatically if needed. On Mac: `/Applications/FilamentCompagnon.app/Contents/MacOS/FilamentCompagnon launch bambu`.
 
-## 7. AMS sync (Bambu Studio)
+## 7. After a FilamentCompagnon update
 
-The printer only stores a filament ID per AMS slot. If you set a slot to one of these filaments **from Bambu Studio's Device tab** (not from the printer's screen), the printer keeps its ID, and every *Synchronize filaments* brings the right profile back instead of "Generic PLA".
+The brands already installed were built by the previous version. The app writes the version that built them in the slicer's data folder (`installed_with.txt`). When it is older, the **Apply** button shows **"update to v…"**: one click regenerates the installed brands with the fixes of the new version, for the same printers.
+
+## 8. AMS slots (Bambu Studio)
+
+The printer only stores a filament ID per AMS slot (`tray_info_idx`). Bambu Studio sends the ID of the profile you pick, but the printer only keeps the IDs it knows: Bambu's own filaments and the user presets synced to your Bambu account.
+
+- **User presets** ("Custom" menu): synced to your account, so the printer keeps their ID. Set the slot from Bambu Studio's **Device** tab (not from the printer's screen), and every *Synchronize filaments* brings the right profile back.
+- **System presets**: they stay on your computer, so the printer drops their ID and the slot falls back to the generic type (e.g. "PLA").
+
+For the brands you load in the AMS, choose **User presets**.
 
 ---
 
