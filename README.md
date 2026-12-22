@@ -27,7 +27,7 @@ A free app for Windows (and macOS and Linux, experimental) that adds 230 filamen
 
 **[⬇ Download FilamentCompagnon v2.1.4 (beta) for Windows](download/FilamentCompagnon_v2.1.4.zip?raw=1)** — unzip it and run `FilamentCompagnon.exe`.
 
-[![VirusTotal: 1/68](https://img.shields.io/badge/VirusTotal-1%2F68-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95) — `FilamentCompagnon.exe` 2.1.4 scanned by 68 antivirus engines on 8 December 2026: only SecureAge flags it; Microsoft Defender, Kaspersky, ESET, Bitdefender and the others find nothing. The app is not code-signed yet, so Windows SmartScreen may still show a warning on first launch.
+[![VirusTotal: 1/68](https://img.shields.io/badge/VirusTotal-1%2F68-brightgreen?logo=virustotal)](https://www.virustotal.com/gui/file/34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95) — `FilamentCompagnon.exe` 2.1.4 scanned by 68 antivirus engines on 22 December 2026: only SecureAge flags it; Microsoft Defender, Kaspersky, ESET, Bitdefender and the others find nothing. The app is not code-signed yet, so Windows SmartScreen may still show a warning on first launch.
 
 All versions (Windows, macOS, Linux) are in the [`download/`](download/) folder, with their SHA-256 checksums.
 

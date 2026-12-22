@@ -7,7 +7,7 @@
 | [FilamentCompagnon_v2.1.4_macOS_Intel.zip](FilamentCompagnon_v2.1.4_macOS_Intel.zip?raw=1) | 2.1.4 (beta), macOS Intel (experimental) | `f22c149146a3ec4eea113a0c5f25800b4dd8c28a863897eb5a635989f70f2d7e` |
 | [FilamentCompagnon_v2.1.4_Linux_x64.tar.gz](FilamentCompagnon_v2.1.4_Linux_x64.tar.gz?raw=1) | 2.1.4 (beta), Linux x64 (experimental) | `7810efabc69b97348570563cf7ccb9a24ab8c1d1e4efb2787f44799213cc310c` |
 
-Unzip and run `FilamentCompagnon.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). VirusTotal report for `FilamentCompagnon.exe` 2.1.4 (SHA-256 `34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95`): [1/68, 8 December 2026](https://www.virustotal.com/gui/file/34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95). The macOS and Linux versions are experimental. See the main [README](../README.md).
+Unzip and run `FilamentCompagnon.exe` (Windows 10/11 64-bit, .NET Desktop Runtime 8). VirusTotal report for `FilamentCompagnon.exe` 2.1.4 (SHA-256 `34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95`): [1/68, 22 December 2026](https://www.virustotal.com/gui/file/34db628e73c6ba2eb8bbc5e89dc36db41fb7d847c58d72fc61b7d5d24c754a95). The macOS and Linux versions are experimental. See the main [README](../README.md).
 
 ## Changes
 
